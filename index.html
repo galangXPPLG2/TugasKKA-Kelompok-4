@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuizSMA — Platform Ulangan Online</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner container">
+      <a href="#" class="nav-logo">Quiz<span>SMA</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link active">Beranda</a></li>
+        <li><a href="#fitur" class="nav-link">Fitur</a></li>
+        <li><a href="#pelajaran" class="nav-link">Pelajaran</a></li>
+        <li><a href="#cara-kerja" class="nav-link">Cara Kerja</a></li>
+        <li><a href="#ulangan" class="nav-link nav-cta-link">Mulai Ulangan</a></li>
+      </ul>
+
+      <!-- Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#hero" class="mob-link">Beranda</a></li>
+      <li><a href="#fitur" class="mob-link">Fitur</a></li>
+      <li><a href="#pelajaran" class="mob-link">Pelajaran</a></li>
+      <li><a href="#cara-kerja" class="mob-link">Cara Kerja</a></li>
+      <li><a href="#ulangan" class="mob-link">Mulai Ulangan</a></li>
+    </ul>
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-blob blob1"></div>
+    <div class="hero-blob blob2"></div>
+
+    <div class="container hero-inner">
+      <div class="hero-badge fade-up" style="--d:0s">
+        <span class="badge-dot"></span>
+        Platform Ulangan Online #1 untuk SMA
+      </div>
+
+      <h1 class="hero-title fade-up" style="--d:.1s">
+        Belajar Lebih <br/>
+        <span class="title-accent">Cerdas</span>,<br/>
+        Nilai Lebih <span class="title-outline">Tinggi.</span>
+      </h1>
+
+      <p class="hero-desc fade-up" style="--d:.2s">
+        Platform ulangan online modern untuk siswa SMA. 10 soal terseleksi per sesi,
+        langsung dengan penilaian otomatis dan pembahasan lengkap.
+      </p>
+
+      <div class="hero-actions fade-up" style="--d:.3s">
+        <a href="#ulangan" class="btn btn-primary">
+          Mulai Ulangan Sekarang
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#cara-kerja" class="btn btn-ghost">Lihat Cara Kerja</a>
+      </div>
+
+      <div class="hero-stats fade-up" style="--d:.4s">
+        <div class="stat">
+          <strong>12.000+</strong>
+          <span>Siswa Aktif</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong>500+</strong>
+          <span>Bank Soal</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong>98%</strong>
+          <span>Kepuasan</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating cards decoration -->
+    <div class="hero-float-card card-a fade-up" style="--d:.5s">
+      <div class="float-icon">🏆</div>
+      <div>
+        <strong>Peringkat #1</strong>
+        <p>Matematika Kelas X</p>
+      </div>
+    </div>
+    <div class="hero-float-card card-b fade-up" style="--d:.6s">
+      <div class="float-icon">⚡</div>
+      <div>
+        <strong>Nilai 95</strong>
+        <p>Fisika — Baru saja</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FITUR ============ -->
+  <section class="section" id="fitur">
+    <div class="container">
+      <div class="section-head fade-up">
+        <div class="section-tag">Fitur Unggulan</div>
+        <h2>Semua yang kamu butuhkan<br/>untuk belajar efektif</h2>
+        <p>Dirancang khusus untuk siswa SMA dengan pengalaman belajar yang menyenangkan.</p>
+      </div>
+
+      <div class="feature-grid">
+        <!-- Card 1 -->
+        <div class="feature-card fc-large fade-up" style="--d:.05s">
+          <div class="fc-icon-wrap ic-purple">
+            <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Soal Terseleksi Berkualitas</h3>
+          <p>Setiap set berisi 10 soal pilihan yang disusun sesuai kurikulum Merdeka Belajar dan diverifikasi oleh guru berpengalaman.</p>
+          <div class="fc-tag">Kurikulum Merdeka</div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="feature-card fade-up" style="--d:.1s">
+          <div class="fc-icon-wrap ic-teal">
+            <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.8"/><path d="M12 6v6l4 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Timer Real-time</h3>
+          <p>Latih manajemen waktu dengan countdown timer yang memberi tekanan seperti ujian sesungguhnya.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="feature-card fade-up" style="--d:.15s">
+          <div class="fc-icon-wrap ic-amber">
+            <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><path d="M9 11l3 3L22 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Nilai Otomatis</h3>
+          <p>Hasil langsung tersedia setelah submit. Tidak perlu menunggu koreksi manual.</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="feature-card fade-up" style="--d:.2s">
+          <div class="fc-icon-wrap ic-pink">
+            <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Pembahasan Lengkap</h3>
+          <p>Setiap soal disertai pembahasan detail agar kamu benar-benar mengerti, bukan sekadar menghafal.</p>
+        </div>
+
+        <!-- Card 5 — wide -->
+        <div class="feature-card fc-wide fade-up" style="--d:.25s">
+          <div class="fc-icon-wrap ic-blue">
+            <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><path d="M18 20V10M12 20V4M6 20v-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Analitik Performa</h3>
+          <p>Pantau perkembangan nilaimu dari waktu ke waktu. Temukan topik yang perlu lebih banyak latihan dengan laporan visual yang mudah dipahami.</p>
+          <div class="fc-progress-bar">
+            <div class="fp-item">
+              <span>Matematika</span>
+              <div class="fp-track"><div class="fp-fill" style="width:82%;background:var(--purple)"></div></div>
+              <strong>82</strong>
+            </div>
+            <div class="fp-item">
+              <span>Fisika</span>
+              <div class="fp-track"><div class="fp-fill" style="width:74%;background:var(--teal)"></div></div>
+              <strong>74</strong>
+            </div>
+            <div class="fp-item">
+              <span>Biologi</span>
+              <div class="fp-track"><div class="fp-fill" style="width:91%;background:var(--amber)"></div></div>
+              <strong>91</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="feature-card fade-up" style="--d:.3s">
+          <div class="fc-icon-wrap ic-teal">
+            <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Multi-Perangkat</h3>
+          <p>Akses dari HP, tablet, atau laptop. Semua tersinkronisasi otomatis.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PELAJARAN ============ -->
+  <section class="section section-alt" id="pelajaran">
+    <div class="container">
+      <div class="section-head fade-up">
+        <div class="section-tag">Mata Pelajaran</div>
+        <h2>Pilih pelajaran yang<br/>ingin kamu kuasai</h2>
+      </div>
+
+      <div class="subject-grid">
+        <div class="subject-card fade-up" style="--d:.05s" data-color="purple" onclick="scrollToQuiz()">
+          <div class="subj-icon">📐</div>
+          <h4>Matematika</h4>
+          <p>Aljabar, Geometri, Statistika</p>
+          <div class="subj-meta"><span>48 soal</span><span class="subj-level">Kelas X–XII</span></div>
+        </div>
+        <div class="subject-card fade-up" style="--d:.1s" data-color="teal" onclick="scrollToQuiz()">
+          <div class="subj-icon">⚛️</div>
+          <h4>Fisika</h4>
+          <p>Mekanika, Termodinamika, Optik</p>
+          <div class="subj-meta"><span>62 soal</span><span class="subj-level">Kelas X–XII</span></div>
+        </div>
+        <div class="subject-card fade-up" style="--d:.15s" data-color="green" onclick="scrollToQuiz()">
+          <div class="subj-icon">🧬</div>
+          <h4>Biologi</h4>
+          <p>Sel, Ekosistem, Genetika</p>
+          <div class="subj-meta"><span>55 soal</span><span class="subj-level">Kelas X–XII</span></div>
+        </div>
+        <div class="subject-card fade-up" style="--d:.2s" data-color="amber" onclick="scrollToQuiz()">
+          <div class="subj-icon">🧪</div>
+          <h4>Kimia</h4>
+          <p>Atom, Ikatan Kimia, Reaksi</p>
+          <div class="subj-meta"><span>44 soal</span><span class="subj-level">Kelas X–XII</span></div>
+        </div>
+        <div class="subject-card fade-up" style="--d:.25s" data-color="pink" onclick="scrollToQuiz()">
+          <div class="subj-icon">🗺️</div>
+          <h4>Geografi</h4>
+          <p>Peta, Atmosfer, Geosfer</p>
+          <div class="subj-meta"><span>38 soal</span><span class="subj-level">Kelas X–XII</span></div>
+        </div>
+        <div class="subject-card fade-up" style="--d:.3s" data-color="blue" onclick="scrollToQuiz()">
+          <div class="subj-icon">🏛️</div>
+          <h4>Sejarah</h4>
+          <p>Prasejarah, Kolonial, Modern</p>
+          <div class="subj-meta"><span>51 soal</span><span class="subj-level">Kelas X–XII</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CARA KERJA ============ -->
+  <section class="section" id="cara-kerja">
+    <div class="container">
+      <div class="section-head fade-up">
+        <div class="section-tag">Cara Kerja</div>
+        <h2>Mulai dalam 3 langkah<br/>yang mudah</h2>
+      </div>
+
+      <div class="steps-row">
+        <div class="step-card fade-up" style="--d:.05s">
+          <div class="step-num">01</div>
+          <h3>Pilih Pelajaran</h3>
+          <p>Tentukan mata pelajaran dan tingkat kelas yang ingin kamu uji. Soal langsung diacak dari bank soal kami.</p>
+        </div>
+        <div class="step-connector fade-up" style="--d:.1s">
+          <svg width="40" height="16" viewBox="0 0 40 16"><path d="M0 8h34M30 2l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="step-card fade-up" style="--d:.15s">
+          <div class="step-num">02</div>
+          <h3>Kerjakan 10 Soal</h3>
+          <p>Jawab 10 soal pilihan ganda dalam waktu yang ditentukan. Navigasi soal bebas bolak-balik.</p>
+        </div>
+        <div class="step-connector fade-up" style="--d:.2s">
+          <svg width="40" height="16" viewBox="0 0 40 16"><path d="M0 8h34M30 2l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="step-card fade-up" style="--d:.25s">
+          <div class="step-num">03</div>
+          <h3>Lihat Hasil & Pembahasan</h3>
+          <p>Nilai muncul instan. Pelajari pembahasan setiap soal untuk memahami konsepnya lebih dalam.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ULANGAN / QUIZ ============ -->
+  <section class="section section-quiz" id="ulangan">
+    <div class="container">
+      <div class="section-head fade-up">
+        <div class="section-tag">Mulai Sekarang</div>
+        <h2>Uji Pengetahuanmu</h2>
+        <p>10 soal Matematika Kelas X — Aljabar Dasar</p>
+      </div>
+
+      <!-- Quiz App -->
+      <div class="quiz-shell fade-up" style="--d:.1s" id="quizShell">
+
+        <!-- Screen: Start -->
+        <div class="quiz-screen" id="screenStart">
+          <div class="qs-icon">📝</div>
+          <h3>Matematika — Aljabar</h3>
+          <p>10 soal · 15 menit · Pilihan ganda</p>
+          <ul class="quiz-rules">
+            <li>✅ Pilih satu jawaban yang paling tepat</li>
+            <li>✅ Kamu boleh menavigasi antar soal</li>
+            <li>✅ Pembahasan tersedia setelah selesai</li>
+            <li>⏱️ Timer akan berjalan saat kamu mulai</li>
+          </ul>
+          <button class="btn btn-primary" id="startBtn">Mulai Ulangan</button>
+        </div>
+
+        <!-- Screen: Quiz -->
+        <div class="quiz-screen hidden" id="screenQuiz">
+          <div class="quiz-topbar">
+            <div class="quiz-progress-text">
+              Soal <span id="qCurrent">1</span> dari <span id="qTotal">10</span>
+            </div>
+            <div class="quiz-timer" id="quizTimer">15:00</div>
+          </div>
+          <div class="quiz-progress-track">
+            <div class="quiz-progress-fill" id="progressFill"></div>
+          </div>
+
+          <div class="question-area" id="questionArea">
+            <p class="q-number">Soal 1</p>
+            <p class="q-text" id="qText"></p>
+            <div class="q-options" id="qOptions"></div>
+          </div>
+
+          <div class="quiz-nav">
+            <button class="btn btn-ghost btn-sm" id="btnPrev" disabled>← Sebelumnya</button>
+            <div class="q-dot-nav" id="qDotNav"></div>
+            <button class="btn btn-ghost btn-sm" id="btnNext">Selanjutnya →</button>
+          </div>
+
+          <div class="quiz-submit-row">
+            <button class="btn btn-primary" id="submitBtn">Kumpulkan Jawaban</button>
+          </div>
+        </div>
+
+        <!-- Screen: Result -->
+        <div class="quiz-screen hidden" id="screenResult">
+          <div class="result-ring-wrap">
+            <svg class="result-ring" width="140" height="140" viewBox="0 0 140 140">
+              <circle cx="70" cy="70" r="58" fill="none" stroke="#f0f0f0" stroke-width="10"/>
+              <circle cx="70" cy="70" r="58" fill="none" stroke="var(--purple)" stroke-width="10"
+                stroke-linecap="round" stroke-dasharray="364" stroke-dashoffset="364"
+                id="scoreRing" transform="rotate(-90 70 70)"/>
+            </svg>
+            <div class="result-score-inner">
+              <strong id="scoreDisplay">0</strong>
+              <span>/100</span>
+            </div>
+          </div>
+
+          <h3 id="resultMessage"></h3>
+          <p id="resultSub"></p>
+
+          <div class="result-stats">
+            <div class="rs-item">
+              <strong id="rsCorrect">0</strong>
+              <span>Benar</span>
+            </div>
+            <div class="rs-item">
+              <strong id="rsWrong">0</strong>
+              <span>Salah</span>
+            </div>
+            <div class="rs-item">
+              <strong id="rsSkip">0</strong>
+              <span>Dilewati</span>
+            </div>
+          </div>
+
+          <button class="btn btn-primary" id="reviewBtn">Lihat Pembahasan</button>
+          <button class="btn btn-ghost" id="retryBtn">Ulangi Lagi</button>
+        </div>
+
+        <!-- Screen: Review -->
+        <div class="quiz-screen hidden" id="screenReview">
+          <h3>Pembahasan Lengkap</h3>
+          <div id="reviewList"></div>
+          <button class="btn btn-primary" id="backToResultBtn">← Kembali ke Hasil</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-col footer-brand">
+        <a href="#" class="nav-logo">Quiz<span>SMA</span></a>
+        <p>Platform ulangan online terbaik untuk siswa SMA Indonesia. Belajar cerdas, raih prestasi.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram" class="soc-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter" class="soc-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#" aria-label="YouTube" class="soc-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58 2.78 2.78 0 001.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.96A29 29 0 0023 12a29 29 0 00-.46-5.58z" stroke="currentColor" stroke-width="1.8"/><polygon points="9.75,15.02 15.5,12 9.75,8.98 9.75,15.02" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h5>Pelajaran</h5>
+        <ul>
+          <li><a href="#">Matematika</a></li>
+          <li><a href="#">Fisika</a></li>
+          <li><a href="#">Kimia</a></li>
+          <li><a href="#">Biologi</a></li>
+          <li><a href="#">Geografi</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>Platform</h5>
+        <ul>
+          <li><a href="#">Tentang Kami</a></li>
+          <li><a href="#">Fitur</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Panduan Guru</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>Bantuan</h5>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Kontak</a></li>
+          <li><a href="#">Kebijakan Privasi</a></li>
+          <li><a href="#">Syarat & Ketentuan</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 QuizSMA. Dibuat dengan ❤️ untuk siswa Indonesia.</p>
+        <p>Semua soal telah diverifikasi sesuai kurikulum Merdeka Belajar.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
